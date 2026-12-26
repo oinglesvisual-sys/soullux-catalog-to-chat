@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## SoulLux architecture
+- Keep store identity and contact configuration in src/config/store.ts and product records in src/data/products.ts so owner updates stay centralized.
+- Use client-only in-memory bag and validated WhatsApp links; no accounts, payment service or backend in this version.
+- Keep order validation and message composition in src/lib/shop.ts with focused tests, so both purchase paths share the same rules.
