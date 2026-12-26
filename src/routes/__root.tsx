@@ -82,10 +82,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "SoulLux Lingerie" },
-      { name: "description", content: "Delicadeza que veste a sua essência. Escolha sua lingerie e peça pelo WhatsApp." },
+      {
+        name: "description",
+        content: "Delicadeza que veste a sua essência. Escolha sua lingerie e peça pelo WhatsApp.",
+      },
       { name: "author", content: "SoulLux Lingerie" },
       { property: "og:title", content: "SoulLux Lingerie" },
-      { property: "og:description", content: "Delicadeza que veste a sua essência. Escolha sua lingerie e peça pelo WhatsApp." },
+      {
+        property: "og:description",
+        content: "Delicadeza que veste a sua essência. Escolha sua lingerie e peça pelo WhatsApp.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@soulluxlingerie" },
@@ -93,7 +99,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap",
+      },
       {
         rel: "stylesheet",
         href: appCss,
