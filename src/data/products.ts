@@ -14,7 +14,8 @@ export type Product = {
   status: "disponível" | "esgotado";
 };
 // Produtos provisórios: confirme estoque e preço antes da publicação.
-// Adicione URLs das fotos reais em imagens; a primeira é a capa, as demais formam a galeria.
+// Fotos retiradas das publicações do Instagram @soulluxlingerie.
+// A primeira imagem é a capa; as demais formam a galeria.
 export const products: Product[] = [
   {
     id: "jade",
@@ -26,7 +27,7 @@ export const products: Product[] = [
     preco: 24.99,
     cores: ["Branco"],
     tamanhos: ["P", "M"],
-    imagens: [],
+    imagens: ["/produtos/conjunto-jade.svg"],
     destaque: true,
     ultimasPecas: false,
     status: "disponível",
@@ -41,7 +42,7 @@ export const products: Product[] = [
     preco: null,
     cores: ["Preto", "Vermelho"],
     tamanhos: ["Único 38–42"],
-    imagens: [],
+    imagens: ["/produtos/conjunto-desejo-vermelho.svg", "/produtos/conjunto-desejo-preto.svg"],
     destaque: true,
     ultimasPecas: false,
     status: "disponível",
@@ -56,7 +57,7 @@ export const products: Product[] = [
     preco: null,
     cores: ["Azul"],
     tamanhos: [],
-    imagens: [],
+    imagens: ["/produtos/babydoll-azul.svg"],
     destaque: false,
     ultimasPecas: false,
     status: "disponível",
@@ -86,7 +87,7 @@ export const products: Product[] = [
     preco: null,
     cores: ["Azul"],
     tamanhos: ["G"],
-    imagens: [],
+    imagens: ["/produtos/conjunto-azul-serenity.svg"],
     destaque: false,
     ultimasPecas: false,
     status: "esgotado",

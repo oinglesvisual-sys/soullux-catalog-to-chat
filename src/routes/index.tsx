@@ -461,8 +461,8 @@ function Shop() {
             </div>
           )}
           <p className="catalog-disclaimer">
-            Um catálogo em construção, com todo o carinho. Fotos reais em breve. Estoque e preços
-            sujeitos à confirmação.
+            Fotos das peças publicadas no Instagram da SoulLux. Estoque e preços sujeitos à
+            confirmação.
           </p>
         </section>
         <section className="how-section" id="como-comprar">
